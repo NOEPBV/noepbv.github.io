@@ -13,7 +13,7 @@ function HomepageHeader() {
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
         <img
-          src="/img/noepbv-logo-dark.png"
+          src="/img/noepbv-logo.png"
           alt="NÖPBV Logo"
           className={styles.heroLogo}
         />

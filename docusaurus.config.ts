@@ -48,7 +48,7 @@ const config: Config = {
       logo: {
         alt: 'NÖPBV Logo',
         src: 'img/noepbv-logo.png',
-        srcDark: 'img/noepbv-logo-dark.png',
+        srcDark: 'img/noepbv-logo.png',
       },
       items: [
         {
