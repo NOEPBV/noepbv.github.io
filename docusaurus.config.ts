@@ -81,19 +81,6 @@ const config: Config = {
           ],
         },
         {
-          title: 'Verband & Kontakt',
-          items: [
-            {
-              label: 'E-Mail Jugendreferat',
-              href: 'mailto:jugend@noepbv.at',
-            },
-            {
-              label: 'NÖPBV Verbandsseite',
-              href: 'https://noepbv.at',
-            },
-          ],
-        },
-        {
           title: 'Repository',
           items: [
             {
