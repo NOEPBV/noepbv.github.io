@@ -15,10 +15,9 @@
    - Übersicht der vorhandenen Arbeitspakete mit kurzer Ein-Wort-Verlinkung zur Detailansicht (z. B. „Details“).
 3. **Stufe 3 – Detailansicht der konkreten Aufgabe (z. B. `/jugendreferat/ausstattung-bekleidung/trikots-trainingsjacken`):**
    - Struktur:
-     - **Worum es konkret geht**
-     - **Was dabei zu tun ist** (konkrete Schritte)
+     - **Ziel**
+     - **Was dabei zu tun ist** (konkrete Schritte; inklusive Timing/Rhythmus falls nötig)
      - **Ansprechpartner & Abstimmung**
-     - **Wann & wie oft**
 
 ## Explizite Weglass-Regeln
 - **Keine Felder zu:**
@@ -26,6 +25,8 @@
   - *Einstiegshürde*
   - *Geeignet für*
   - *Status 2027* (Verantwortliche und Status für 2027 werden separat im Google Sheet gepflegt)
+- **Keine Infoboxen / Eckdaten-Tabellen am Anfang der Detailansicht.**
+- **Kein separater Abschnitt „Wann & wie oft“:** Zeitliche Angaben gehören falls nötig direkt unter „Was dabei zu tun ist“.
 - **Kein persönlicher Name des Referenten.**
 - **Keine Angabe von „Aktuelle Aufgabe“ auf der Startseite:** Boxen beschreiben nur den jeweiligen Aufgabenbereich.
 - **Keine langen Button-Texte:** Buttons für Verlinkungen zu Bereichen oder Detailaufgaben bestehen aus nur einem kurzen Wort (z. B. „Details“).

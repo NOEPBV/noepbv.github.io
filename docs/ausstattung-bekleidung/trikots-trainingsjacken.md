@@ -6,14 +6,7 @@ sidebar_position: 2
 
 # Paket 1: Organisation von NÖPBV-Trikots & Trainingsjacken (Jugend Grands Prix)
 
-| Eckdaten | Details |
-| :--- | :--- |
-| **Aufgabenbereich** | Ausstattung & Verbandsbekleidung |
-| **Rhythmus** | Saisonal bzw. anlassbezogen vor Jugend Grands Prix (vor allem vor der Herbst-/Wintersaison oder bei Neuzugängen) |
-
----
-
-## Worum es konkret geht
+## Ziel
 
 Einheitliches, gut sichtbares Auftreten der NÖPBV-Jugendlichen bei Jugend Grands Prix – am Tisch im Trikot und besonders in der kälteren Jahreszeit auch abseits des Tisches in einheitlichen Trainingsjacken statt privater Jacken oder Pullover.
 
@@ -21,7 +14,7 @@ Einheitliches, gut sichtbares Auftreten der NÖPBV-Jugendlichen bei Jugend Grand
 
 ## Was dabei zu tun ist
 
-- Bei Coaches und Eltern abfragen, wer bei den Grands Prix dabei ist, wer schon ein Trikot hat (z. B. von Staatsmeisterschaften) und welche Teile bzw. Größen noch fehlen.
+- Saisonal bzw. anlassbezogen vor Jugend Grands Prix (vor allem vor der Herbst-/Wintersaison oder bei Neuzugängen) bei Coaches und Eltern abfragen, wer dabei ist, wer schon ein Trikot hat (z. B. von Staatsmeisterschaften) und welche Teile bzw. Größen noch fehlen.
 - Budget- und Freigabeabstimmung mit Präsident Goran Darda (bei Bedarf auch Kassier Norbert Frodl) sowie fachliche Abstimmung mit Sportwart Michael Schwaiger.
 - Bestellung, Lieferung und Ausgabe an die Jugendlichen koordinieren.
 
@@ -33,9 +26,3 @@ Einheitliches, gut sichtbares Auftreten der NÖPBV-Jugendlichen bei Jugend Grand
 - **Präsident NÖPBV:** Goran Darda (Budgetfreigabe)
 - **Kassier NÖPBV:** Norbert Frodl (bei Bedarf Budget/Abrechnung)
 - **Coaches & Eltern der Jugendlichen:** Bedarf, vorhandene Trikots, Größen
-
----
-
-## Wann & wie oft
-
-Saisonal bzw. anlassbezogen vor Jugend Grands Prix (vor allem vor der Herbst-/Wintersaison oder bei Neuzugängen).
