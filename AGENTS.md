@@ -1,0 +1,30 @@
+# Vorgaben für Antigravity / Agents: NÖPBV Jugendreferat
+
+## Grundsatz & Tonalität
+- **Keine Prosa-Aufblähung & kein PR-Sprech:** Texte kurz, sachlich, auf den Punkt und einladend halten.
+- **Nichts dazu erfinden:** Ausschließlich Fakten und Aufgaben verwenden, die vom Benutzer explizit bereitgestellt wurden. Keine Phantasie-Pakete, keine spekulativen Bereiche (wie Kadertraining, Social Media etc.), solange sie nicht gebrieft wurden.
+- **Kein „Sugarcoating“:** Aufgaben direkt, ehrlich und ungeschminkt beschreiben (Aufwände und Realität nicht schönreden).
+
+## Struktur der Navigation (3 Stufen)
+1. **Stufe 1 – Übersicht der Aufgabenbereiche (`/jugendreferat`):**
+   - Kurze, sachliche Einleitung des Jugendreferats (Johannes „Hannes“ Lichtenwallner).
+   - Übersicht der tatsächlich erfassten Aufgabenbereiche.
+   - Kontakt zum Jugendreferenten.
+2. **Stufe 2 – Übersicht der Aufgaben im Aufgabenbereich (z. B. `/jugendreferat/ausstattung-bekleidung`):**
+   - Kurze Erläuterung des Bereichs.
+   - Übersicht der vorhandenen Arbeitspakete mit Verlinkung zur Detailansicht.
+3. **Stufe 3 – Detailansicht der konkreten Aufgabe (z. B. `/jugendreferat/ausstattung-bekleidung/trikots-trainingsjacken`):**
+   - Struktur:
+     - **Worum es konkret geht**
+     - **Was dabei zu tun ist** (konkrete Schritte)
+     - **Ansprechpartner & Abstimmung**
+     - **Wann & wie oft**
+     - **Zeitaufwand**
+     - **Kontakt / Mitwirkung**
+
+## Explizite Weglass-Regeln
+- **Keine Felder zu:**
+  - *Einstiegshürde*
+  - *Geeignet für*
+  - *Status 2027* (Verantwortliche und Status für 2027 werden separat im Google Sheet gepflegt)
+- **Keine Platzhalter- oder Ergänzungshinweise am Seitenende** (z. B. keine Sätze wie „Hier können später weitere Aufgaben ergänzt werden“).

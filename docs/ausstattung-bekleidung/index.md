@@ -6,15 +6,11 @@ sidebar_position: 1
 
 # Aufgabenbereich: Ausstattung & Verbandsbekleidung
 
-Unsere Jugendlichen repräsentieren den Niederösterreichischen Pool-Billard-Verband bei nationalen Jugend Grands Prix, Österreichischen Meisterschaften und weiteren Verbandsturnieren. Ein geschlossener, einheitlicher Auftritt stärkt nicht nur das Teamgefühl und das Selbstbewusstsein der Spielerinnen und Spieler, sondern sorgt auch für eine professionelle und gut sichtbare Präsenz Niederösterreichs in den Billardhallen.
-
-In diesem Aufgabenbereich geht es um die praktische Umsetzung: von der Bedarfsermittlung bei Vereinen, Eltern und Coaches über die Budget- und Designabstimmung bis hin zur Bestellung und termingerechten Übergabe vor den Turnieren.
+Dieser Aufgabenbereich umfasst die Verbandsbekleidung und Ausstattung der Jugendlichen des NÖPBV bei Turnieren und Verbandseinsätzen.
 
 ---
 
 ## Aufgaben in diesem Bereich
-
-Hier findest du die Aufgaben und Arbeitspakete, die in diesem Bereich anfallen. Klicke auf ein Paket, um alle Details, Abläufe und Schnittstellen einzusehen:
 
 <div className="card-container" style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '1rem', marginTop: '1.5rem', marginBottom: '2rem'}}>
 
@@ -26,11 +22,6 @@ Hier findest du die Aufgaben und Arbeitspakete, die in diesem Bereich anfallen. 
   <p>
     Einheitliches Auftreten bei Jugend Grands Prix – am Tisch im Trikot und abseits des Tisches in Verbands-Trainingsjacken.
   </p>
-  <ul style={{paddingLeft: '1.2rem', marginBottom: '1.25rem'}}>
-    <li>Bedarfsabfrage bei Coaches & Eltern</li>
-    <li>Budgetabstimmung mit Vorstand & Sportwart</li>
-    <li>Koordination von Bestellung & Ausgabe</li>
-  </ul>
   <a className="button button--primary button--block" href="/jugendreferat/ausstattung-bekleidung/trikots-trainingsjacken">
     Zur Aufgaben-Detailansicht →
   </a>
@@ -40,10 +31,8 @@ Hier findest du die Aufgaben und Arbeitspakete, die in diesem Bereich anfallen. 
 
 ---
 
-## Du möchtest hier mitwirken?
+## Kontakt & Mitwirkung
 
-Wenn du dich in diesem Aufgabenbereich einbringen möchtest oder Fragen zu den Abläufen hast, wende dich gerne direkt an:
-
-**Johannes „Hannes“ Lichtenwallner**  
+Johannes „Hannes“ Lichtenwallner  
 Jugendreferent NÖPBV  
 E-Mail: [jugend@noepbv.at](mailto:jugend@noepbv.at)
