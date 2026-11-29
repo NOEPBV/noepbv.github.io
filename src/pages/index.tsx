@@ -17,12 +17,11 @@ function HomepageHeader() {
           alt="NÖPBV Logo"
           className={styles.heroLogo}
         />
-        <Heading as="h1" className="hero__title" style={{color: '#ffffff', fontWeight: 900}}>
-          {siteConfig.title}
+        <Heading as="h1" className={styles.heroSubtitle}>
+          {siteConfig.tagline}
         </Heading>
-        <p className={styles.heroSubtitle}>{siteConfig.tagline}</p>
         <p className={styles.heroLead}>
-          Jugendreferat: Aufgaben & Mitwirkungsmöglichkeiten
+          Aufgaben & Mitwirkungsmöglichkeiten
         </p>
       </div>
     </header>

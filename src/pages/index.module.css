@@ -16,11 +16,12 @@
 }
 
 .heroSubtitle {
-  font-size: 1.35rem;
-  font-weight: 500;
-  max-width: 680px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  max-width: 720px;
   margin: 0.5rem auto 1rem auto;
-  opacity: 0.95;
+  opacity: 0.98;
 }
 
 .heroLead {
