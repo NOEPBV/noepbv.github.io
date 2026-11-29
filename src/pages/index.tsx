@@ -40,9 +40,6 @@ export default function Home(): ReactNode {
           <Heading as="h2" style={{marginBottom: '0.5rem'}}>
             Aufgabenbereiche des Jugendreferats
           </Heading>
-          <p style={{fontSize: '1.05rem', color: 'var(--ifm-color-emphasis-700)'}}>
-            E-Mail: <a href="mailto:jugend@noepbv.at">jugend@noepbv.at</a>
-          </p>
           <p>
             Die Aufgaben im Jugendreferat sind in modulare Arbeitspakete unterteilt – mit konkreten Tätigkeiten, Ansprechpartnern und realistischen Zeitaufwänden.
           </p>
@@ -72,14 +69,6 @@ export default function Home(): ReactNode {
               </Link>
             </div>
           </div>
-        </div>
-
-        <div style={{borderTop: '1px solid var(--ifm-color-emphasis-200)', paddingTop: '1.5rem'}}>
-          <Heading as="h3" style={{marginBottom: '0.5rem'}}>Kontakt & Mitwirkung</Heading>
-          <p style={{marginBottom: 0}}>
-            Wenn du ein Aufgabenpaket übernehmen oder mitwirken möchtest, melde dich gerne direkt beim Jugendreferat:<br />
-            <strong>NÖPBV Jugendreferat</strong> · E-Mail: <a href="mailto:jugend@noepbv.at">jugend@noepbv.at</a>
-          </p>
         </div>
       </main>
     </Layout>

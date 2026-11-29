@@ -46,10 +46,3 @@ Saisonal bzw. anlassbezogen vor Jugend Grands Prix (vor allem vor der Herbst-/Wi
 ## Zeitaufwand
 
 ca. 3–5 Stunden pro Bestellrunde (verteilt über mehrere Wochen).
-
----
-
-## Kontakt & Mitwirkung
-
-NÖPBV Jugendreferat  
-E-Mail: [jugend@noepbv.at](mailto:jugend@noepbv.at)

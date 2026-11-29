@@ -9,7 +9,6 @@
 1. **Stufe 1 – Übersicht der Aufgabenbereiche (`/jugendreferat`):**
    - Kurze, sachliche Einleitung des Jugendreferats.
    - Übersicht der tatsächlich erfassten Aufgabenbereiche.
-   - Kontakt zum Jugendreferat.
 2. **Stufe 2 – Übersicht der Aufgaben im Aufgabenbereich (z. B. `/jugendreferat/ausstattung-bekleidung`):**
    - Kurze Erläuterung des Bereichs.
    - Übersicht der vorhandenen Arbeitspakete mit Verlinkung zur Detailansicht.
@@ -20,14 +19,14 @@
      - **Ansprechpartner & Abstimmung**
      - **Wann & wie oft**
      - **Zeitaufwand**
-     - **Kontakt / Mitwirkung**
 
 ## Explizite Weglass-Regeln
 - **Keine Felder zu:**
   - *Einstiegshürde*
   - *Geeignet für*
   - *Status 2027* (Verantwortliche und Status für 2027 werden separat im Google Sheet gepflegt)
-- **Keine persönlichen Namen des Jugendreferenten:** Der Name von Johannes / Hannes Lichtenwallner wird nirgends genannt. Kontakt neutral über „Jugendreferat NÖPBV“ bzw. E-Mail (`jugend@noepbv.at`).
+- **Kein persönlicher Name des Jugendreferenten.**
+- **Keine erfundenen Kontakt- & Mitwirkungs-Abschnitte:** Weder auf der Startseite noch auf den Bereichs- oder Detailseiten Abschnitte wie „Kontakt & Mitwirkung“ oder Aufrufe wie „Wenn du mitwirken möchtest...“ hinzufügen. Der Link wird vom Benutzer selbst mit den individuellen Kontaktdaten versendet.
 - **Keine Platzhalter- oder Ergänzungshinweise am Seitenende** (z. B. keine Sätze wie „Hier können später weitere Aufgaben ergänzt werden“).
 
 ## Git- & Workflow-Regeln

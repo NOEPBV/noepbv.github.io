@@ -30,10 +30,3 @@ Aufgaben sind in modulare Pakete unterteilt, jeweils mit klaren Tätigkeiten, An
 </div>
 
 </div>
-
----
-
-## Kontakt & Mitwirkung
-
-NÖPBV Jugendreferat  
-E-Mail: [jugend@noepbv.at](mailto:jugend@noepbv.at)
