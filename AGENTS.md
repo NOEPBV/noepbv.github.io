@@ -28,3 +28,6 @@
   - *Geeignet für*
   - *Status 2027* (Verantwortliche und Status für 2027 werden separat im Google Sheet gepflegt)
 - **Keine Platzhalter- oder Ergänzungshinweise am Seitenende** (z. B. keine Sätze wie „Hier können später weitere Aufgaben ergänzt werden“).
+
+## Git- & Workflow-Regeln
+- **Kein Push ohne explizite Aufforderung:** Niemals selbstständig nach GitHub pushen (`git push`). Änderungen nur lokal vornehmen, prüfen und committen. Ein Push erfolgt erst nach ausdrücklicher Freigabe durch den Benutzer.
