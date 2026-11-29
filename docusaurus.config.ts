@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'NÖPBV',
   tagline: 'Niederösterreichischer Pool Billard Verband',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/logo.svg',
 
   // Production URL of your site
   url: 'https://noepbv.github.io',

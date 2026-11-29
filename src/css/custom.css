@@ -1,30 +1,114 @@
 /**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+ * NÖPBV – Niederösterreichischer Pool Billard Verband
+ * Theme Option A: NÖ-Tradition (Blau & Gold)
  */
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  /* NÖPBV Blau (Primärfarbe) */
+  --ifm-color-primary: #004b87;
+  --ifm-color-primary-dark: #00447a;
+  --ifm-color-primary-darker: #004073;
+  --ifm-color-primary-darkest: #00355f;
+  --ifm-color-primary-light: #005294;
+  --ifm-color-primary-lighter: #00569b;
+  --ifm-color-primary-lightest: #0061af;
+
+  /* NÖPBV Gold / Gelb (Akzent) */
+  --noepbv-gold: #f5a623;
+  --noepbv-gold-hover: #d98e14;
+  --noepbv-gold-light: #fff8ec;
+  --noepbv-gold-border: #f8cf88;
+  --noepbv-gold-text: #8a5300;
+
+  --noepbv-gradient-blue: linear-gradient(135deg, #002847 0%, #004b87 60%, #0066b3 100%);
+  --noepbv-gradient-gold: linear-gradient(135deg, #ffc107 0%, #e08700 100%);
+
+  --ifm-navbar-background-color: #ffffff;
+  --ifm-navbar-shadow: 0 2px 8px rgba(0, 40, 71, 0.08);
+
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(0, 75, 135, 0.08);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #4a9df8;
+  --ifm-color-primary-dark: #2f8ef7;
+  --ifm-color-primary-darker: #2186f6;
+  --ifm-color-primary-darkest: #096ddb;
+  --ifm-color-primary-light: #65acf9;
+  --ifm-color-primary-lighter: #73b3fa;
+  --ifm-color-primary-lightest: #9cc9fc;
+
+  --noepbv-gold: #ffb703;
+  --noepbv-gold-hover: #ffc233;
+  --noepbv-gold-light: #2b2005;
+  --noepbv-gold-border: #5c4309;
+  --noepbv-gold-text: #ffd166;
+
+  --noepbv-gradient-blue: linear-gradient(135deg, #021424 0%, #002847 60%, #003e6b 100%);
+
+  --ifm-navbar-background-color: #0b131e;
+  --docusaurus-highlighted-code-line-bg: rgba(74, 157, 248, 0.15);
+}
+
+/* Navbar */
+.navbar__title {
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.navbar__brand {
+  margin-right: 2rem;
+}
+
+/* Card Styling */
+.card-container .card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid var(--ifm-color-emphasis-200) !important;
+}
+
+.card-container .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 75, 135, 0.12);
+  border-color: var(--ifm-color-primary-light) !important;
+}
+
+/* Hero Banner Accent Button */
+.button--gold {
+  background: var(--noepbv-gold);
+  color: #1a1a1a !important;
+  font-weight: 700;
+  border: none;
+  box-shadow: 0 4px 14px rgba(245, 166, 35, 0.4);
+  transition: all 0.2s ease;
+}
+
+.button--gold:hover {
+  background: var(--noepbv-gold-hover);
+  color: #000000 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(217, 142, 20, 0.5);
+}
+
+/* Badges / Pill tags */
+.badge--gold {
+  display: inline-block;
+  background-color: var(--noepbv-gold-light);
+  color: var(--noepbv-gold-text);
+  border: 1px solid var(--noepbv-gold-border);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.badge--blue {
+  display: inline-block;
+  background-color: rgba(0, 75, 135, 0.1);
+  color: var(--ifm-color-primary);
+  border: 1px solid rgba(0, 75, 135, 0.2);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
 }

@@ -25,6 +25,9 @@ Hier findest du die einzelnen Aufgabenbereiche des Jugendreferats. Klicke auf ei
 <div className="card-container" style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '1rem', marginTop: '1.5rem', marginBottom: '2rem'}}>
 
 <div className="card" style={{border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '8px', padding: '1.25rem', backgroundColor: 'var(--ifm-card-background-color)'}}>
+  <div style={{marginBottom: '0.75rem'}}>
+    <span className="badge--blue">Bereich 1</span>
+  </div>
   <h3 style={{marginTop: 0}}>👕 Ausstattung & Verbandsbekleidung</h3>
   <p>
     Einheitliches und professionelles Auftreten unserer Jugendkaderspieler bei nationalen Turnieren und Meisterschaften.

@@ -19,8 +19,8 @@ Hier findest du die Aufgaben und Arbeitspakete, die in diesem Bereich anfallen. 
 <div className="card-container" style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '1rem', marginTop: '1.5rem', marginBottom: '2rem'}}>
 
 <div className="card" style={{border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '8px', padding: '1.25rem', backgroundColor: 'var(--ifm-card-background-color)'}}>
-  <div style={{display: 'inline-block', backgroundColor: 'var(--ifm-color-primary-lightest)', color: 'var(--ifm-color-primary-darkest)', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.8rem', fontWeight: 'bold', marginBottom: '0.5rem'}}>
-    Paket 1
+  <div style={{marginBottom: '0.75rem'}}>
+    <span className="badge--gold">Paket 1</span>
   </div>
   <h3 style={{marginTop: '0.25rem'}}>Organisation von NÖPBV-Trikots & Trainingsjacken (Jugend Grands Prix)</h3>
   <p>

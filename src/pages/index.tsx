@@ -11,18 +11,23 @@ import styles from './index.module.css';
 function HomepageHeader() {
   const {siteConfig} = useDocusaurusContext();
   return (
-    <header className={clsx('hero hero--primary', styles.heroBanner)}>
+    <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
-        <Heading as="h1" className="hero__title">
+        <img
+          src="/img/logo.svg"
+          alt="NÖPBV Logo"
+          className={styles.heroLogo}
+        />
+        <Heading as="h1" className="hero__title" style={{color: '#ffffff', fontWeight: 900}}>
           {siteConfig.title}
         </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <p style={{fontSize: '1.25rem', maxWidth: '700px', margin: '0 auto 1.5rem auto'}}>
-          Portal & Mitwirkungsplattform des NÖPBV-Jugendreferats
+        <p className={styles.heroSubtitle}>{siteConfig.tagline}</p>
+        <p className={styles.heroLead}>
+          Offizielles Informations- und Mitwirkungsportal des Jugendreferats
         </p>
         <div className={styles.buttons}>
           <Link
-            className="button button--secondary button--lg"
+            className="button button--gold button--lg"
             to="/jugendreferat">
             Zu den Aufgaben & Mitwirkungsmöglichkeiten 🎱
           </Link>
