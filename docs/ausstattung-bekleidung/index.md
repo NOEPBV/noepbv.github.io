@@ -33,6 +33,5 @@ Dieser Aufgabenbereich umfasst die Verbandsbekleidung und Ausstattung der Jugend
 
 ## Kontakt & Mitwirkung
 
-Johannes „Hannes“ Lichtenwallner  
-Jugendreferent NÖPBV  
+NÖPBV Jugendreferat  
 E-Mail: [jugend@noepbv.at](mailto:jugend@noepbv.at)

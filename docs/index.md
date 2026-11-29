@@ -35,6 +35,5 @@ Aufgaben sind in modulare Pakete unterteilt, jeweils mit klaren Tätigkeiten, An
 
 ## Kontakt & Mitwirkung
 
-Johannes „Hannes“ Lichtenwallner  
-Jugendreferent NÖPBV  
+NÖPBV Jugendreferat  
 E-Mail: [jugend@noepbv.at](mailto:jugend@noepbv.at)

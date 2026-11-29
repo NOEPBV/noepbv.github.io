@@ -51,6 +51,5 @@ ca. 3–5 Stunden pro Bestellrunde (verteilt über mehrere Wochen).
 
 ## Kontakt & Mitwirkung
 
-Johannes „Hannes“ Lichtenwallner  
-Jugendreferent NÖPBV  
+NÖPBV Jugendreferat  
 E-Mail: [jugend@noepbv.at](mailto:jugend@noepbv.at)
