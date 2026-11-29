@@ -8,8 +8,9 @@
 }
 
 .heroLogo {
-  width: 110px;
-  height: 110px;
+  width: 220px;
+  max-width: 90%;
+  height: auto;
   margin-bottom: 1.5rem;
   filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.3));
 }
@@ -35,8 +36,8 @@
   }
 
   .heroLogo {
-    width: 85px;
-    height: 85px;
+    width: 160px;
+    height: auto;
   }
 
   .heroSubtitle {

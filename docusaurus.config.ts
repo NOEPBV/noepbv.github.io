@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'NÖPBV',
   tagline: 'Niederösterreichischer Pool Billard Verband',
-  favicon: 'img/logo.svg',
+  favicon: 'img/favicon.png',
 
   // Production URL of your site
   url: 'https://noepbv.github.io',
@@ -45,10 +45,10 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'NÖPBV',
       logo: {
         alt: 'NÖPBV Logo',
-        src: 'img/logo.svg',
+        src: 'img/noepbv-logo.png',
+        srcDark: 'img/noepbv-logo-dark.png',
       },
       items: [
         {

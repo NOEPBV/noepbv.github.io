@@ -52,6 +52,16 @@
 }
 
 /* Navbar */
+.navbar__logo {
+  height: 2.2rem;
+  margin-right: 0.75rem;
+}
+
+.navbar__logo img {
+  height: 100%;
+  width: auto;
+}
+
 .navbar__title {
   font-weight: 800;
   letter-spacing: 0.5px;
