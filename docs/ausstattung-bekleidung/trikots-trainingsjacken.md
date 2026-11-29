@@ -10,7 +10,6 @@ sidebar_position: 2
 | :--- | :--- |
 | **Aufgabenbereich** | Ausstattung & Verbandsbekleidung |
 | **Rhythmus** | Saisonal bzw. anlassbezogen vor Jugend Grands Prix (vor allem vor der Herbst-/Wintersaison oder bei Neuzugängen) |
-| **Zeitaufwand** | ca. 3–5 Stunden pro Bestellrunde (verteilt über mehrere Wochen) |
 
 ---
 
@@ -40,9 +39,3 @@ Einheitliches, gut sichtbares Auftreten der NÖPBV-Jugendlichen bei Jugend Grand
 ## Wann & wie oft
 
 Saisonal bzw. anlassbezogen vor Jugend Grands Prix (vor allem vor der Herbst-/Wintersaison oder bei Neuzugängen).
-
----
-
-## Zeitaufwand
-
-ca. 3–5 Stunden pro Bestellrunde (verteilt über mehrere Wochen).

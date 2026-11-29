@@ -21,7 +21,7 @@ function HomepageHeader() {
           {siteConfig.tagline}
         </Heading>
         <p className={styles.heroLead}>
-          Aufgaben & Mitwirkungsmöglichkeiten
+          Jugendförderung: Aufgaben & Mitwirkungsmöglichkeiten
         </p>
       </div>
     </header>
@@ -31,16 +31,16 @@ function HomepageHeader() {
 export default function Home(): ReactNode {
   return (
     <Layout
-      title="NÖPBV Jugendreferat – Aufgaben & Mitwirkung"
-      description="Übersicht der Aufgaben und Mitwirkungsmöglichkeiten im Jugendreferat des Niederösterreichischen Pool Billard Verbands (NÖPBV).">
+      title="NÖPBV Jugendförderung – Aufgaben & Mitwirkung"
+      description="Übersicht der Aufgaben und Mitwirkungsmöglichkeiten in der Jugendförderung des Niederösterreichischen Pool Billard Verbands (NÖPBV).">
       <HomepageHeader />
       <main className="container padding-vert--xl" style={{maxWidth: '960px'}}>
         <div style={{marginBottom: '2rem'}}>
           <Heading as="h2" style={{marginBottom: '0.5rem'}}>
-            Aufgabenbereiche des Jugendreferats
+            Aufgabenbereiche der Jugendförderung
           </Heading>
           <p>
-            Die Aufgaben im Jugendreferat sind in modulare Arbeitspakete unterteilt – mit konkreten Tätigkeiten, Ansprechpartnern und realistischen Zeitaufwänden.
+            Die Aufgaben in der Jugendförderung sind in modulare Arbeitspakete unterteilt – mit konkreten Tätigkeiten und Ansprechpartnern.
           </p>
         </div>
 
@@ -53,18 +53,15 @@ export default function Home(): ReactNode {
               <Heading as="h3" style={{marginTop: 0, marginBottom: '0.75rem'}}>
                 👕 Ausstattung & Verbandsbekleidung
               </Heading>
-              <p>
+              <p style={{marginBottom: 0}}>
                 Verbandsbekleidung und Ausstattung der NÖPBV-Jugendlichen bei Turnieren und Verbandseinsätzen.
-              </p>
-              <p style={{fontSize: '0.9rem', color: 'var(--ifm-color-emphasis-700)'}}>
-                <strong>Aktuelle Aufgabe:</strong> Organisation von NÖPBV-Trikots & Trainingsjacken (Jugend Grands Prix)
               </p>
             </div>
             <div style={{marginTop: '1.5rem'}}>
               <Link
-                className="button button--primary button--block"
+                className="button button--primary"
                 to="/jugendreferat/ausstattung-bekleidung">
-                Zum Aufgabenbereich & den Paketen →
+                Details
               </Link>
             </div>
           </div>

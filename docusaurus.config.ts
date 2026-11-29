@@ -55,7 +55,7 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'jugendreferatSidebar',
           position: 'left',
-          label: 'Jugendreferat (Aufgaben & Mitwirkung)',
+          label: 'Jugendförderung',
         },
         {
           href: 'https://github.com/NOEPBV/noepbv.github.io',
@@ -68,7 +68,7 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: 'Jugendreferat',
+          title: 'Jugendförderung',
           items: [
             {
               label: 'Übersicht Aufgabenbereiche',

@@ -1,14 +1,14 @@
 ---
-title: Aufgaben & Mitwirkung im Jugendreferat
+title: Aufgaben & Mitwirkung in der Jugendförderung
 sidebar_label: Übersicht Aufgabenbereiche
 slug: /
 ---
 
-# NÖPBV Jugendreferat: Aufgaben & Mitwirkung
+# NÖPBV Jugendförderung: Aufgaben & Mitwirkung
 
-Übersicht der Aufgaben und Mitwirkungsmöglichkeiten im Jugendreferat des Niederösterreichischen Pool-Billard-Verbands (NÖPBV).
+Übersicht der Aufgaben und Mitwirkungsmöglichkeiten in der Jugendförderung des Niederösterreichischen Pool-Billard-Verbands (NÖPBV).
 
-Aufgaben sind in modulare Pakete unterteilt, jeweils mit klaren Tätigkeiten, Ansprechpartnern und realistischen Zeitaufwänden.
+Aufgaben sind in modulare Pakete unterteilt – mit konkreten Tätigkeiten und Ansprechpartnern.
 
 ---
 
@@ -24,8 +24,8 @@ Aufgaben sind in modulare Pakete unterteilt, jeweils mit klaren Tätigkeiten, An
   <p>
     Organisation von NÖPBV-Trikots und Trainingsjacken für Jugend Grands Prix.
   </p>
-  <a className="button button--primary button--block" href="/jugendreferat/ausstattung-bekleidung">
-    Zu den Aufgaben in diesem Bereich →
+  <a className="button button--primary" href="/jugendreferat/ausstattung-bekleidung">
+    Details
   </a>
 </div>
 

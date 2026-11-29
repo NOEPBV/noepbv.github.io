@@ -22,8 +22,8 @@ Dieser Aufgabenbereich umfasst die Verbandsbekleidung und Ausstattung der Jugend
   <p>
     Einheitliches Auftreten bei Jugend Grands Prix – am Tisch im Trikot und abseits des Tisches in Verbands-Trainingsjacken.
   </p>
-  <a className="button button--primary button--block" href="/jugendreferat/ausstattung-bekleidung/trikots-trainingsjacken">
-    Zur Aufgaben-Detailansicht →
+  <a className="button button--primary" href="/jugendreferat/ausstattung-bekleidung/trikots-trainingsjacken">
+    Details
   </a>
 </div>
 
