@@ -78,6 +78,10 @@ const config: Config = {
               label: 'Ausstattung & Verbandsbekleidung',
               to: '/jugendreferat/ausstattung-bekleidung',
             },
+            {
+              label: 'Jugendlandeskadertraining',
+              to: '/jugendreferat/landeskadertraining',
+            },
           ],
         },
         {

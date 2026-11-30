@@ -65,6 +65,27 @@ export default function Home(): ReactNode {
               </Link>
             </div>
           </div>
+
+          <div className="card" style={{border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '8px', padding: '1.5rem', backgroundColor: 'var(--ifm-card-background-color)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between'}}>
+            <div>
+              <div style={{marginBottom: '0.75rem'}}>
+                <span className="badge--blue">Aufgabenbereich</span>
+              </div>
+              <Heading as="h3" style={{marginTop: 0, marginBottom: '0.75rem'}}>
+                🎱 Jugendlandeskadertraining
+              </Heading>
+              <p style={{marginBottom: 0}}>
+                Organisation und Durchführung von Kadertrainings sowie Leitung einzelner Trainingseinheiten.
+              </p>
+            </div>
+            <div style={{marginTop: '1.5rem'}}>
+              <Link
+                className="button button--primary"
+                to="/jugendreferat/landeskadertraining">
+                Details
+              </Link>
+            </div>
+          </div>
         </div>
       </main>
     </Layout>

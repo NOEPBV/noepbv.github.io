@@ -11,7 +11,9 @@ Verfolgung offener und erledigter Aufgaben für das Repository `noepbv.github.io
   - Stufe 1: Übersicht Aufgabenbereiche (`/jugendreferat`)
   - Stufe 2: Übersicht Aufgaben im Aufgabenbereich (`/jugendreferat/ausstattung-bekleidung`)
   - Stufe 3: Detailansicht der konkreten Aufgabe (`/jugendreferat/ausstattung-bekleidung/trikots-trainingsjacken`)
-- [x] **Paket 1 eingepflegt:** *Organisation von NÖPBV-Trikots & Trainingsjacken (Jugend Grands Prix)* strikt nach den bereitgestellten Daten
+- [x] **Aufgabenbereich Jugendlandeskadertraining eingepflegt:**
+  - Paket 1: *Veranstalten von Jugendlandeskadertraining*
+  - Paket 2: *Trainingseinheit bei Jugendlandeskadertraining leiten*
 - [x] **GitHub-Deployment konfiguriert:** GitHub Actions Workflow (`.github/workflows/deploy.yml`) für automatisches Deployment auf GitHub Pages
 - [x] **Theme (Blau & Gold) implementiert:** NÖ-Farben, offizielles NÖPBV-Logo und Favicon
 - [x] **AGENTS.md angelegt:** Vorgaben gegen Textaufblähung und Fiktion dauerhaft verankert

@@ -29,4 +29,17 @@ Aufgaben sind in modulare Pakete unterteilt – mit konkreten Tätigkeiten und A
   </a>
 </div>
 
+<div className="card" style={{border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '8px', padding: '1.25rem', backgroundColor: 'var(--ifm-card-background-color)'}}>
+  <div style={{marginBottom: '0.75rem'}}>
+    <span className="badge--blue">Aufgabenbereich</span>
+  </div>
+  <h3 style={{marginTop: 0}}>Jugendlandeskadertraining</h3>
+  <p>
+    Organisation und Durchführung von Kadertrainings sowie Leitung einzelner Trainingseinheiten.
+  </p>
+  <a className="button button--primary" href="/jugendreferat/landeskadertraining">
+    Details
+  </a>
+</div>
+
 </div>
