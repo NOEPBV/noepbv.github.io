@@ -16,3 +16,4 @@ Weitergabe von Fachwissen im Bereich Poolbillard durch erfolgreiche Sportlerinne
 
 - Du leitest eine Trainingseinheit (z. B. 1,5 Stunden) bei einem Jugendlandeskadertraining, während eine andere Einheit ein anderer Fachexperte oder eine Fachexpertin übernimmt.
 - Du gibst dein Fachwissen im Bereich Poolbillard an die Jugendlichen weiter. Pädagogische Kenntnisse stehen dabei nicht im Vordergrund, sondern das reine Fachwissen.
+- Du stimmst dich mit der Leitung des Jugendlandeskadertrainings ab.
