@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Aufgabenbereich: Jugendlandeskadertraining
 
-Dieser Aufgabenbereich umfasst die Organisation und Durchführung von Landeskadertrainings für die Jugendlichen des NÖPBV sowie die fachliche Leitung einzelner Trainingseinheiten.
+Dieser Aufgabenbereich umfasst die Organisation und Durchführung von Landeskadertrainings für die Jugendlichen des NÖPBV, die fachliche Leitung einzelner Trainingseinheiten sowie die Verpflegung bei Veranstaltungen.
 
 ---
 
@@ -36,6 +36,19 @@ Dieser Aufgabenbereich umfasst die Organisation und Durchführung von Landeskade
     Du gibst dein Billard-Fachwissen in einer einzelnen Trainingseinheit (z. B. 1,5 Stunden) an die Jugendlichen weiter.
   </p>
   <a className="button button--primary" href="/jugendreferat/landeskadertraining/trainingseinheit-leiten">
+    Details
+  </a>
+</div>
+
+<div className="card" style={{border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '8px', padding: '1.25rem', backgroundColor: 'var(--ifm-card-background-color)'}}>
+  <div style={{marginBottom: '0.75rem'}}>
+    <span className="badge--gold">Paket 3</span>
+  </div>
+  <h3 style={{marginTop: '0.25rem'}}>Mittagessen für die Jugendlichen vorbereiten</h3>
+  <p>
+    Du übernimmst die Vorbereitung des Mittagessens für ein einzelnes Kadertraining oder eine Landesmeisterschaft.
+  </p>
+  <a className="button button--primary" href="/jugendreferat/landeskadertraining/mittagessen-vorbereiten">
     Details
   </a>
 </div>

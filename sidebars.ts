@@ -36,6 +36,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'landeskadertraining/veranstaltung-kadertraining',
         'landeskadertraining/trainingseinheit-leiten',
+        'landeskadertraining/mittagessen-vorbereiten',
       ],
     },
   ],

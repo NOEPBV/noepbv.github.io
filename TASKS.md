@@ -14,6 +14,7 @@ Verfolgung offener und erledigter Aufgaben für das Repository `noepbv.github.io
 - [x] **Aufgabenbereich Jugendlandeskadertraining eingepflegt:**
   - Paket 1: *Veranstalten von Jugendlandeskadertraining*
   - Paket 2: *Trainingseinheit bei Jugendlandeskadertraining leiten*
+  - Paket 3: *Mittagessen für die Jugendlichen vorbereiten*
 - [x] **GitHub-Deployment konfiguriert:** GitHub Actions Workflow (`.github/workflows/deploy.yml`) für automatisches Deployment auf GitHub Pages
 - [x] **Theme (Blau & Gold) implementiert:** NÖ-Farben, offizielles NÖPBV-Logo und Favicon
 - [x] **AGENTS.md angelegt:** Vorgaben gegen Textaufblähung und Fiktion dauerhaft verankert
