@@ -20,7 +20,7 @@ Dieser Aufgabenbereich umfasst die Verbandsbekleidung und Ausstattung der Jugend
   </div>
   <h3 style={{marginTop: '0.25rem'}}>Organisation von NÖPBV-Trikots & Trainingsjacken (Jugend Grands Prix)</h3>
   <p>
-    Einheitliches Auftreten bei Jugend Grands Prix – am Tisch im Trikot und abseits des Tisches in Verbands-Trainingsjacken.
+    Du koordinierst das einheitliche Auftreten bei Jugend Grands Prix – am Tisch im Trikot und abseits des Tisches in Verbands-Trainingsjacken.
   </p>
   <a className="button button--primary" href="/jugendreferat/ausstattung-bekleidung/trikots-trainingsjacken">
     Details

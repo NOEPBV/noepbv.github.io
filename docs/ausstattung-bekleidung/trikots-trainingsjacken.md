@@ -14,9 +14,9 @@ Einheitliches, gut sichtbares Auftreten der NÖPBV-Jugendlichen bei Jugend Grand
 
 ## Was dabei zu tun ist
 
-- Saisonal bzw. anlassbezogen vor Jugend Grands Prix (vor allem vor der Herbst-/Wintersaison oder bei Neuzugängen) bei Coaches und Eltern abfragen, wer dabei ist, wer schon ein Trikot hat (z. B. von Staatsmeisterschaften) und welche Teile bzw. Größen noch fehlen.
-- Budget- und Freigabeabstimmung mit Präsident Goran Darda (bei Bedarf auch Kassier Norbert Frodl) sowie fachliche Abstimmung mit Sportwart Michael Schwaiger.
-- Bestellung, Lieferung und Ausgabe an die Jugendlichen koordinieren.
+- Du fragst saisonal bzw. anlassbezogen vor Jugend Grands Prix (vor allem vor der Herbst-/Wintersaison oder bei Neuzugängen) bei Coaches und Eltern ab, wer dabei ist, wer schon ein Trikot hat (z. B. von Staatsmeisterschaften) und welche Teile bzw. Größen noch fehlen.
+- Du stimmst das Budget und die Freigabe mit Präsident Goran Darda (bei Bedarf auch Kassier Norbert Frodl) sowie fachlich mit Sportwart Michael Schwaiger ab.
+- Du koordinierst die Bestellung, Lieferung und Ausgabe an die Jugendlichen.
 
 ---
 

@@ -20,7 +20,7 @@ Dieser Aufgabenbereich umfasst die Organisation und Durchführung von Landeskade
   </div>
   <h3 style={{marginTop: '0.25rem'}}>Veranstalten von Jugendlandeskadertraining</h3>
   <p>
-    Organisation von idealerweise vier Landeskadertrainings pro Jahr inklusive Termin- und Ortsabstimmung sowie pädagogischer Leitung.
+    Du organisierst eines von vier Landeskadertrainings pro Jahr inklusive Termin- und Ortsabstimmung sowie pädagogischer Leitung.
   </p>
   <a className="button button--primary" href="/jugendreferat/landeskadertraining/veranstaltung-kadertraining">
     Details
@@ -33,7 +33,7 @@ Dieser Aufgabenbereich umfasst die Organisation und Durchführung von Landeskade
   </div>
   <h3 style={{marginTop: '0.25rem'}}>Trainingseinheit bei Jugendlandeskadertraining leiten</h3>
   <p>
-    Weitergabe von Billard-Fachwissen durch erfolgreiche Sportlerinnen und Sportler in einzelnen Trainingseinheiten (z. B. 1,5 Stunden).
+    Du gibst dein Billard-Fachwissen in einer einzelnen Trainingseinheit (z. B. 1,5 Stunden) an die Jugendlichen weiter.
   </p>
   <a className="button button--primary" href="/jugendreferat/landeskadertraining/trainingseinheit-leiten">
     Details

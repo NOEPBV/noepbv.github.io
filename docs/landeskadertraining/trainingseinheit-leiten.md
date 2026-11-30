@@ -14,9 +14,9 @@ Weitergabe von fundiertem Billard-Fachwissen durch erfolgreiche Sportlerinnen un
 
 ## Was dabei zu tun ist
 
-- Leitung einer Trainingseinheit (z. B. 1,5 Stunden) bei einem Jugendlandeskadertraining.
-- Vermittlung von Fachwissen im Bereich Poolbillard an die Jugendlichen (pädagogische Vorkenntnisse stehen nicht im Vordergrund, der Fokus liegt auf der sportlichen und fachlichen Wissensvermittlung).
-- Abstimmung der Inhalte mit der Gesamtorganisation des Kadertrainings und gegebenenfalls weiteren Fachexperten, die andere Einheiten übernehmen.
+- Du leitest eine Trainingseinheit (z. B. 1,5 Stunden) bei einem Jugendlandeskadertraining.
+- Du vermittelst dein Fachwissen im Bereich Poolbillard an die Jugendlichen (pädagogische Kenntnisse stehen nicht im Vordergrund, der Fokus liegt rein auf der sportlichen und fachlichen Wissensvermittlung).
+- Du stimmst die Inhalte deiner Einheit mit der Gesamtorganisation des Kadertrainings und gegebenenfalls weiteren Fachexperten ab, die andere Einheiten leiten.
 
 ---
 

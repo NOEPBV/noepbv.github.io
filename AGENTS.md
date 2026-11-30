@@ -2,6 +2,7 @@
 
 ## Grundsatz & Tonalität
 - **Wording:** Der Bereich heißt **„Jugendförderung“** (nicht „Jugendreferat“).
+- **Ansprache:** Direkte Ansprache mit „Du“ (z. B. „Du organisierst eines von 4 Jugendlandeskadertrainings...“, „Du stimmst ab...“).
 - **Keine Prosa-Aufblähung & kein PR-Sprech:** Texte kurz, sachlich, auf den Punkt und einladend halten.
 - **Nichts dazu erfinden:** Ausschließlich Fakten und Aufgaben verwenden, die vom Benutzer explizit bereitgestellt wurden. Keine Phantasie-Pakete, keine spekulativen Bereiche (wie Kadertraining, Social Media etc.), solange sie nicht gebrieft wurden.
 - **Kein „Sugarcoating“:** Aufgaben direkt und sachlich beschreiben.

@@ -14,11 +14,11 @@ Regelmäßige Durchführung von Jugendlandeskadertrainings (ideal sind vier Term
 
 ## Was dabei zu tun ist
 
-- Idealerweise vier Landeskadertrainings pro Jahr planen und umsetzen.
-- Terminfindung in Abstimmung mit dem NÖPBV- und ÖPBV-Terminkalender.
-- Austragungsort organisieren.
-- Eventuell Sportler organisieren, die Fachwissen an die Jugendlichen weitergeben.
-- Pädagogische Leitung des Trainings übernehmen und die aktive Mitarbeit der Jugendlichen unterstützen.
+- Du organisierst eines von idealerweise vier Jugendlandeskadertrainings pro Jahr (oder mehrere, je nach deinen zeitlichen Möglichkeiten).
+- Du findest den passenden Termin in Abstimmung mit dem NÖPBV- und ÖPBV-Terminkalender.
+- Du organisierst den Austragungsort.
+- Du organisierst eventuell Sportlerinnen oder Sportler, die Fachwissen an die Jugendlichen weitergeben.
+- Du übernimmst die pädagogische Leitung des Trainings und unterstützt die aktive Mitarbeit der Jugendlichen.
 
 ---
 
