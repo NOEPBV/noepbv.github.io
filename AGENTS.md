@@ -18,9 +18,10 @@
    - Struktur:
      - **Ziel**
      - **Was dabei zu tun ist** (konkrete Schritte; inklusive Timing/Rhythmus falls nötig)
-     - **Ansprechpartner & Abstimmung**
+     - **Ansprechpartner & Abstimmung** (NUR WENN VOM BENUTZER EXPLIZIT BEREITGESTELLT; ansonsten diesen Abschnitt komplett weglassen)
 
 ## Explizite Weglass-Regeln
+- **Keine erfundenen Inhalte oder Abschnitte:** Wenn der Benutzer zu einer Aufgabe keine Ansprechpartner oder Abstimmungswege nennt, wird der Abschnitt „Ansprechpartner & Abstimmung“ NICHT eingeführt. Es dürfen niemals Rollen (wie Sportwart, Präsident etc.) oder Abstimmungen hinzuerfunden werden.
 - **Keine Felder zu:**
   - *Zeitaufwand* (wird bei allen Aufgaben weggelassen)
   - *Einstiegshürde*
