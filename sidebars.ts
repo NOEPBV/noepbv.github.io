@@ -39,6 +39,22 @@ const sidebars: SidebarsConfig = {
         'landeskadertraining/mittagessen-vorbereiten',
       ],
     },
+    {
+      type: 'category',
+      label: 'Öffentlichkeitsarbeit',
+      collapsed: false,
+      link: {
+        type: 'doc',
+        id: 'oeffentlichkeitsarbeit/index',
+      },
+      items: [
+        'oeffentlichkeitsarbeit/technische-implementierung-website',
+        'oeffentlichkeitsarbeit/technische-websitebetreuung',
+        'oeffentlichkeitsarbeit/redaktionelle-betreuung-website',
+        'oeffentlichkeitsarbeit/social-media',
+        'oeffentlichkeitsarbeit/pressearbeit',
+      ],
+    },
   ],
 };
 

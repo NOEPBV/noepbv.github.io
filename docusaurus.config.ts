@@ -82,6 +82,10 @@ const config: Config = {
               label: 'Jugendlandeskadertraining',
               to: '/jugendreferat/landeskadertraining',
             },
+            {
+              label: 'Öffentlichkeitsarbeit',
+              to: '/jugendreferat/oeffentlichkeitsarbeit',
+            },
           ],
         },
         {
